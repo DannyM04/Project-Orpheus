@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/p3_background"
+    tools:context=".PlaylistCreateActivity">
+
+    <!-- Header strip -->
+    <View
+        android:id="@+id/headerStrip"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:background="?attr/colorPrimary"
+        android:rotation="-6"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/editPlaylist_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CREATE PLAYLIST"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-black"
+        android:textColor="?attr/colorOnPrimary"
+        android:shadowColor="#202020"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="6"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="40dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- Playlist Name Field -->
+
+    <!-- Add Songs Button -->
+    <EditText
+        android:id="@+id/playlistName_field"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="64dp"
+        android:background="?attr/colorPrimary"
+        android:hint="Playlist Name"
+        android:inputType="text"
+        android:padding="14dp"
+        android:textColor="@color/p3_white"
+        android:textColorHint="#BBBBBB"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editPlaylist_txt" />
+
+    <Button
+        android:id="@+id/addsongs_btn"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="ADD SONGS"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/p3_white"
+        android:background="@drawable/p3_button"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/playlistName_field"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Song List -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintTop_toBottomOf="@id/addsongs_btn"
+        app:layout_constraintBottom_toTopOf="@id/createPlaylistSubmit_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/createTrackList_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="?attr/colorPrimary"
+            android:padding="12dp"/>
+    </ScrollView>
+
+
+    <!-- Submit Button -->
+
+    <!-- Return Button -->
+    <Button
+        android:id="@+id/createPlaylistSubmit_btn"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/p3_button"
+        android:text="SUBMIT"
+        android:textColor="@color/p3_white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/createPlaylistReturn_btn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/createPlaylistReturn_btn"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="RETURN"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/p3_white"
+        android:background="@drawable/p3_button"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

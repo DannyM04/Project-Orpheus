@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- INTERNET + FIREBASE -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- LOCATION (Required for geofencing + fused location) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- MEDIA PLAYBACK (Android 13+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <!-- Older devices still need READ_EXTERNAL_STORAGE -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <!-- Foreground Service Permissions (CRITICAL for zoneService to run) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+    <!-- Notification permission (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <!-- GPS Hardware -->
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.P3P.Blue"
+        tools:targetApi="31">
+
+        <!-- Foreground service -->
+        <service
+            android:name=".ZoneService"
+            android:exported="false"
+            android:foregroundServiceType="location|mediaPlayback" />
+
+        <!-- Activities -->
+        <activity
+            android:name=".SetOutdoorActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".StartActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ZoneDeleteActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ZoneCreatePlaylistsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ZoneCreateActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ZoneMenuActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PlaylistEditActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PlaylistCreateActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LocalPlayMenuActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+
+        <!-- Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+        <!-- MAIN entry point -->
+        <activity
+            android:name=".HubActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- DO NOT redefine theme-based colors here -->
+    <!-- p3_primary and p3_surface already exist in colors.xml -->
+    <!-- and MUST NOT be real hex colors -->
+
+    <!-- Extra static shared colors -->
+    <color name="p3_white">#FFFFFF</color>
+    <color name="p3_black">#000000</color>
+
+    <!-- Optional accents (only if you actually use them somewhere) -->
+    <color name="p3_blue">#0F6DB3</color>
+    <color name="p3_blue_light">#5BB8FF</color>
+    <color name="p3_glow">#66CCFF</color>
+
+
+</resources>

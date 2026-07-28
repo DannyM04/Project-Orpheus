@@ -1,0 +1,42 @@
+<resources>
+
+    <!-- BLUE THEME (MDC-Compatible) -->
+    <style name="Theme.P3P.Blue" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- DISABLE elevation overlay tinting (the source of purple shift) -->
+        <item name="elevationOverlayEnabled">false</item>
+
+        <!-- Prevent forced dark manipulation -->
+        <item name="android:forceDarkAllowed">false</item>
+
+        <!-- Your existing theme colors -->
+        <item name="themePrimary">@color/p3_blue_primary</item>
+        <item name="themeSurface">@color/p3_blue_surface</item>
+
+        <!-- Bind to Material Components system -->
+        <item name="colorPrimary">@color/p3_blue_primary</item>
+        <item name="colorOnPrimary">@color/p3_white</item>
+
+        <item name="colorSurface">@color/p3_blue_surface</item>
+        <item name="colorOnSurface">@color/p3_white</item>
+
+        <!-- Optional for consistency -->
+        <item name="colorPrimaryVariant">@color/p3_blue_primary</item>
+        <item name="colorSecondary">@color/p3_blue_primary</item>
+        <item name="colorSecondaryVariant">@color/p3_blue_primary</item>
+    </style>
+
+
+    <!-- PINK THEME (same fixes) -->
+    <style name="Theme.P3P.Pink" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+
+        <item name="themePrimary">@color/p3_pink_primary</item>
+        <item name="themeSurface">@color/p3_pink_surface</item>
+
+        <item name="colorPrimary">@color/p3_pink_primary</item>
+        <item name="colorOnPrimary">@color/p3_white</item>
+    </style>
+</resources>

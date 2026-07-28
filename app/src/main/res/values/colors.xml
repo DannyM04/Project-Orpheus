@@ -1,0 +1,12 @@
+<resources>
+
+        <!-- Blue Theme -->
+        <color name="p3_blue_primary">#0094FF</color>     <!-- True P3 blue -->
+        <color name="p3_blue_surface">#112233</color>
+
+        <!-- Pink Theme -->
+        <color name="p3_pink_primary">#E84A7A</color>
+        <color name="p3_pink_surface">#3A1530</color>
+
+</resources>
+

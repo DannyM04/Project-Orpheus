@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Existing attrs -->
+    <attr name="colorBackground" format="color" />
+    <attr name="colorSurface" format="color" />
+    <attr name="colorPrimary" format="color" />
+    <attr name="colorOnPrimary" format="color" />
+
+    <!-- NEW required custom attrs -->
+    <attr name="themePrimary" format="color" />
+    <attr name="themeSurface" format="color" />
+
+</resources>
